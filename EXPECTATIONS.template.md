@@ -8,8 +8,8 @@ Ids are append only. A rule is never renumbered.
 
 Rules that apply to every medium live here. None yet. Your agent adds the first one from your first correction.
 
-<!-- Rule format, shown once as a comment:
-## S001: Short title in plain words
+<!-- Rule format, shown once as a comment. A real rule starts with a heading line like the next line, at the start of a line:
+S000: Short title in plain words (this comment is not a rule)
 **Medium:** global
 **Your words:** "quote the feedback exactly"
 **Source:** date, draft or conversation name
