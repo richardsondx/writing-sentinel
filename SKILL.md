@@ -32,7 +32,7 @@ Then create `EXPECTATIONS.md`, seed it with any rule the pasted material support
 1. Name the medium before you write: tweet, social post, article, newsletter, joke, speech, video script, or email.
 2. Read the Global rules plus the rules for that medium in `EXPECTATIONS.md`. Draft with the file open, not from memory.
 3. Run the pre-send check: `python3 kit/check.py --draft <draft> --medium <medium> --rules EXPECTATIONS.md`
-4. Fix every pattern violation. Read every manual rule yourself and fix what it catches.
+4. Fix every pattern violation. Read every manual rule and fix anything it flags in the draft.
 5. Show the writer the draft plus a one line check result: violations found, lines fixed, manual rules read.
 
 ## When the writer corrects you
