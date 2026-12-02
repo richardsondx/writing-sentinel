@@ -1,0 +1,11 @@
+rule_id,title,medium,status,added_date
+S001,Cut the word very,global,Active,2026-01-10
+S002,Name a person once then use a pronoun,global,Active,2026-01-10
+S101,Keep tweets under 200 characters,tweet,Active,2026-01-11
+S102,Use at most one hashtag in a tweet,tweet,Active,2026-01-11
+S103,Do not open a tweet with So,tweet,Active,2026-01-12
+S201,Open an article with a question,article,Active,2026-01-12
+S202,Never use the word delve,article,Active,2026-01-13
+S203,Do not open an article with In today's world,article,Active,2026-01-13
+S301,Cut filler words from speeches,speech,Active,2026-01-14
+S302,Keep spoken sentences under 25 words,speech,Active,2026-01-14
