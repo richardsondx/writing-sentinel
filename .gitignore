@@ -1,0 +1,7 @@
+*.pyc
+__pycache__/
+.DS_Store
+# Your learned rules are yours. If you fork this repo to learn your own style,
+# keep your filled-in EXPECTATIONS.md and rule-ledger.csv private:
+EXPECTATIONS.md
+rule-ledger.csv
